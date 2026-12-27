@@ -1,8 +1,8 @@
 cask "super-terminal" do
-  version "4.0.0"
-  sha256 "4c2169dba46007c35241b14c688318a6a1445d2f9b3d9c95517cd56b7fab10b0"
+  version "4.0.1"
+  sha256 "fe59307cb15bfcfb8fe6fb69a68e1ed82e34f90c369e2eb2e229cd6d2a36dd14"
 
-  url "https://github.com/bugwheels94/super-terminal/releases/download/v4.0.0/Super.Terminal_4.0.0_aarch64.dmg"
+  url "https://github.com/bugwheels94/super-terminal/releases/download/v4.0.1/Super.Terminal_4.0.1_aarch64.dmg"
   name "Super Terminal"
   desc "Terminal management desktop app"
   homepage "https://github.com/bugwheels94/super-terminal"
