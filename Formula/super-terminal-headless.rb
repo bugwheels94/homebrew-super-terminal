@@ -1,24 +1,24 @@
 class SuperTerminalHeadless < Formula
   desc "Headless terminal management server with PTY, WebSocket, and SQLite"
   homepage "https://github.com/bugwheels94/super-terminal"
-  version "4.1.0"
+  version "4.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/bugwheels94/super-terminal/releases/download/v4.1.0/super-terminal-headless-aarch64-apple-darwin.tar.gz"
-      sha256 "bcbedf064783cdddfee82e6226da587b6042ae029221244b5abc2faa4b17e87f"
+      url "https://github.com/bugwheels94/super-terminal/releases/download/v4.2.0/super-terminal-headless-aarch64-apple-darwin.tar.gz"
+      sha256 "363187115cb95162fd52bb13f437f2ee8757cf0e074053b6496f83e2846b05e4"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/bugwheels94/super-terminal/releases/download/v4.1.0/super-terminal-headless-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5691cf06730404a4244d6f15e1058b515b610104ac15002c29ff1967e058e871"
+      url "https://github.com/bugwheels94/super-terminal/releases/download/v4.2.0/super-terminal-headless-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "9d7e10133a176819ab3a586499a73956f071ce74ec62d5679056139842033424"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/bugwheels94/super-terminal/releases/download/v4.1.0/super-terminal-headless-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d81c714162c903c4654dacd813748b40e10c1c62bb64485b099c9c90b62f7c9b"
+      url "https://github.com/bugwheels94/super-terminal/releases/download/v4.2.0/super-terminal-headless-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "22ed3146098f3ceb811333cec3389e46686e3dd1c249a3431265273ee45eb2c2"
     end
   end
 
